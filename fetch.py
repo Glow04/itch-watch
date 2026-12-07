@@ -4,11 +4,6 @@ import json, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 
 GAMES = {
-    "desert-stalker": [
-        "https://zetands.itch.io/desert-stalker/devlog.rss",
-        "https://zetan.itch.io/desert-stalker/devlog.rss",
-        "https://zetands.itch.io/desert-stalker-016/devlog.rss",
-    ],
     "eternum": [
         "https://caribdis.itch.io/eternum/devlog.rss",
     ],
@@ -44,20 +39,6 @@ def fetch_rss(urls):
     raise RuntimeError(last)
 
 
-def probe_authors(pages):
-    """抓作者页，列出可见的游戏 slug，用于排查 404。"""
-    out = {}
-    for p in pages:
-        try:
-            html = get(p).decode("utf-8", "replace")
-            slugs = sorted(set(re.findall(r'href="(/[a-z0-9][a-z0-9-]{2,}/[a-z0-9-]+)"', html)))
-            hits = [x for x in slugs if "desert" in x.lower() or "stalker" in x.lower()]
-            out[p] = {"status": "ok", "hits": hits[:20], "n_links": len(slugs)}
-        except Exception as e:
-            out[p] = {"status": "err", "error": str(e)}
-    return out
-
-
 def main():
     out = {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     failed = 0
@@ -69,9 +50,6 @@ def main():
             out[key] = {"error": str(e)}
             failed += 1
             print("ERR", key, e)
-    if out.get("desert-stalker", {}).get("error"):
-        out["_debug"] = probe_authors(["https://itch.io/search?q=desert+stalker",
-                                       "https://itch.io/search?q=desertstalker"])
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     return 1 if failed == len(GAMES) else 0
