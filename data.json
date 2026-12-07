@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T16:53:38Z",
+  "fetched_at": "2026-12-07T16:54:21Z",
   "desert-stalker": {
     "error": "https://zetands.itch.io/desert-stalker-016/devlog.rss -> HTTP Error 404: Not Found"
   },
@@ -18,31 +18,17 @@
     "feed": "https://zanithone.itch.io/a-house-in-the-rift/devlog.rss"
   },
   "_debug": {
-    "https://zetands.itch.io/": {
+    "https://itch.io/search?q=desert+stalker": {
       "status": "ok",
-      "slugs": []
+      "hits": [
+        "/games/tag-desert"
+      ],
+      "n_links": 6
     },
-    "https://zetan.itch.io/": {
+    "https://itch.io/search?q=desertstalker": {
       "status": "ok",
-      "slugs": [
-        "/blog",
-        "/bundles",
-        "/comics",
-        "/community",
-        "/developers",
-        "/devlogs",
-        "/directory",
-        "/game-assets",
-        "/games",
-        "/jams",
-        "/jobs",
-        "/login",
-        "/register",
-        "/sales",
-        "/support",
-        "/tags",
-        "/tools"
-      ]
+      "hits": [],
+      "n_links": 5
     }
   }
 }
