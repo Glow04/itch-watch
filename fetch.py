@@ -50,8 +50,9 @@ def probe_authors(pages):
     for p in pages:
         try:
             html = get(p).decode("utf-8", "replace")
-            slugs = sorted(set(re.findall(r'href="(/[a-z0-9][a-z0-9-]{2,})/?"', html)))
-            out[p] = {"status": "ok", "slugs": slugs[:40]}
+            slugs = sorted(set(re.findall(r'href="(/[a-z0-9][a-z0-9-]{2,}/[a-z0-9-]+)"', html)))
+            hits = [x for x in slugs if "desert" in x.lower() or "stalker" in x.lower()]
+            out[p] = {"status": "ok", "hits": hits[:20], "n_links": len(slugs)}
         except Exception as e:
             out[p] = {"status": "err", "error": str(e)}
     return out
@@ -69,7 +70,8 @@ def main():
             failed += 1
             print("ERR", key, e)
     if out.get("desert-stalker", {}).get("error"):
-        out["_debug"] = probe_authors(["https://zetands.itch.io/", "https://zetan.itch.io/"])
+        out["_debug"] = probe_authors(["https://itch.io/search?q=desert+stalker",
+                                       "https://itch.io/search?q=desertstalker"])
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     return 1 if failed == len(GAMES) else 0
