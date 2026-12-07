@@ -17,21 +17,27 @@ UA = {"User-Agent": "Mozilla/5.0 itch-watch"}
 def fetch_rss(urls):
     last = None
     for url in urls:
-        try:
-            req = urllib.request.Request(url, headers=UA)
-            root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
-            item = root.find("./channel/item")
-            if item is None:
-                raise RuntimeError("no <item>")
-            return {
-                "title": (item.findtext("title") or "").strip(),
-                "link": (item.findtext("link") or "").strip(),
-                "date": (item.findtext("pubDate") or "").strip(),
-                "guid": (item.findtext("guid") or item.findtext("link") or "").strip(),
-                "feed": url,
-            }
-        except Exception as e:
-            last = "%s -> %s" % (url, e)
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(url, headers=UA)
+                root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+                item = root.find("./channel/item")
+                if item is None:
+                    raise RuntimeError("no <item>")
+                return {
+                    "title": (item.findtext("title") or "").strip(),
+                    "link": (item.findtext("link") or "").strip(),
+                    "date": (item.findtext("pubDate") or "").strip(),
+                    "guid": (item.findtext("guid") or item.findtext("link") or "").strip(),
+                    "feed": url,
+                }
+            except Exception as e:
+                last = "%s -> %s" % (url, e)
+                if "429" in str(e) and attempt < 2:
+                    time.sleep(15)      # itch 限流，等一会儿再来
+                    continue
+                break
+        time.sleep(2)
     raise RuntimeError(last)
 
 
