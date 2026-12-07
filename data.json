@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-07T16:52:49Z",
+  "fetched_at": "2026-12-07T16:53:38Z",
   "desert-stalker": {
-    "error": "https://zetan.itch.io/desert-stalker/devlog.rss -> HTTP Error 404: Not Found"
+    "error": "https://zetands.itch.io/desert-stalker-016/devlog.rss -> HTTP Error 404: Not Found"
   },
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
@@ -16,5 +16,33 @@
     "date": "Mon, 23 Nov 2026 16:36:01 GMT",
     "guid": "https://zanithone.itch.io/a-house-in-the-rift/devlog/1800681/new-free-version-on-itch-and-0817-in-beta-on-patreon",
     "feed": "https://zanithone.itch.io/a-house-in-the-rift/devlog.rss"
+  },
+  "_debug": {
+    "https://zetands.itch.io/": {
+      "status": "ok",
+      "slugs": []
+    },
+    "https://zetan.itch.io/": {
+      "status": "ok",
+      "slugs": [
+        "/blog",
+        "/bundles",
+        "/comics",
+        "/community",
+        "/developers",
+        "/devlogs",
+        "/directory",
+        "/game-assets",
+        "/games",
+        "/jams",
+        "/jobs",
+        "/login",
+        "/register",
+        "/sales",
+        "/support",
+        "/tags",
+        "/tools"
+      ]
+    }
   }
 }
