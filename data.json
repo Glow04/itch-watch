@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T16:55:08Z",
+  "fetched_at": "2026-12-07T17:01:32Z",
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
     "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
@@ -13,5 +13,47 @@
     "date": "Mon, 23 Nov 2026 16:36:01 GMT",
     "guid": "https://zanithone.itch.io/a-house-in-the-rift/devlog/1800681/new-free-version-on-itch-and-0817-in-beta-on-patreon",
     "feed": "https://zanithone.itch.io/a-house-in-the-rift/devlog.rss"
+  },
+  "freshwomen-s3": {
+    "title": "FreshWomen S3 (36%) - Available now!",
+    "link": "https://oppaiman.itch.io/freshwomen/devlog/1529784/freshwomen-s3-36-available-now",
+    "date": "Thu, 21 May 2026 14:41:10 GMT",
+    "guid": "https://oppaiman.itch.io/freshwomen/devlog/1529784/freshwomen-s3-36-available-now",
+    "feed": "https://oppaiman.itch.io/freshwomen/devlog.rss"
+  },
+  "reclaiming-the-lost": {
+    "error": "https://passionsportal.itch.io/reclaiming-the-lost/devlog.rss -> HTTP Error 404: Not Found"
+  },
+  "taffy-tales-redux": {
+    "error": "https://thedarkpassenger.itch.io/taffy-tales/devlog.rss -> HTTP Error 404: Not Found"
+  },
+  "monster-girl-tavern": {
+    "title": "Monster Girl Tavern 1.1",
+    "link": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog/1767931/monster-girl-tavern-11",
+    "date": "Tue, 10 Nov 2026 16:20:29 GMT",
+    "guid": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog/1767931/monster-girl-tavern-11",
+    "feed": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog.rss"
+  },
+  "_debug": {
+    "reclaiming-the-lost": [
+      "lui421/mina-mangkukulam",
+      "brooklynannarkie/reclaiming-the-magic",
+      "zeinging/reclaim-the-landfill",
+      "zeningongberkeleyedu/reclaiming-past",
+      "darksilvergames/roarreclaiming-the-house",
+      "okydev9/elemental-conquest-reclaiming-the-core",
+      "pascal-x/the-orphan-reclaiming-the-property",
+      "monster-meow-studios/the-king-of-hell-reclaiming-the-throne",
+      "deanabii/six-seven",
+      "mtrider/voidscar",
+      "headless-press/domes-of-the-deluged-chasm",
+      "radiantbunny/lil-bun-and-the-coll",
+      "geostorm55555/rea-the-c",
+      "jumpgategames/tvstmawgtsib",
+      "randomdooodle/fruits-of-labor"
+    ],
+    "taffy-tales-redux": [
+      "search failed: HTTP Error 429: Too Many Requests"
+    ]
   }
 }
