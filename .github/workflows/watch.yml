@@ -1,0 +1,67 @@
+name: itch-watch
+
+on:
+  schedule:
+    - cron: "20 1 * * *"   # UTC 01:20 = 北京时间 09:20
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch itch devlog
+        run: |
+          python3 - <<'PY'
+          import json, time, urllib.request
+          import xml.etree.ElementTree as ET
+
+          GAMES = {
+              "desert-stalker": ["https://zetands.itch.io/desert-stalker/devlog.rss",
+                                 "https://zetan.itch.io/desert-stalker/devlog.rss"],
+              "eternum": ["https://caribdis.itch.io/eternum/devlog.rss"],
+              "a-house-in-the-rift": ["https://zanithone.itch.io/a-house-in-the-rift/devlog.rss"],
+          }
+          UA = {"User-Agent": "Mozilla/5.0 itch-watch"}
+
+          def fetch(urls):
+              last = None
+              for u in urls:
+                  try:
+                      req = urllib.request.Request(u, headers=UA)
+                      raw = urllib.request.urlopen(req, timeout=30).read()
+                      item = ET.fromstring(raw).find("./channel/item")
+                      if item is None:
+                          raise RuntimeError("no item")
+                      return {"title": (item.findtext("title") or "").strip(),
+                              "link": (item.findtext("link") or "").strip(),
+                              "date": (item.findtext("pubDate") or "").strip(),
+                              "guid": (item.findtext("guid") or item.findtext("link") or "").strip(),
+                              "feed": u}
+                  except Exception as e:
+                      last = "%s -> %s" % (u, e)
+              raise RuntimeError(last)
+
+          out = {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+          bad = 0
+          for k, urls in GAMES.items():
+              try:
+                  out[k] = fetch(urls)
+                  print("ok", k, out[k]["title"])
+              except Exception as e:
+                  out[k] = {"error": str(e)}
+                  bad += 1
+                  print("ERR", k, e)
+          open("data.json", "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False, indent=2))
+          raise SystemExit(1 if bad == len(GAMES) else 0)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "itch-watch"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "update $(date -u +%F)"
+          git push
