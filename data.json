@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T17:02:15Z",
+  "fetched_at": "2026-12-07T17:03:12Z",
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
     "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
@@ -22,10 +22,10 @@
     "feed": "https://oppaiman.itch.io/freshwomen/devlog.rss"
   },
   "reclaiming-the-lost": {
-    "error": "https://passionsportal.itch.io/reclaiming-the-lost/devlog.rss -> HTTP Error 404: Not Found"
+    "error": "https://passion-portal.itch.io/reclaiming-the-lost-game/devlog.rss -> HTTP Error 429: Too Many Requests"
   },
   "taffy-tales-redux": {
-    "error": "https://thedarkpassenger.itch.io/taffy-tales/devlog.rss -> HTTP Error 404: Not Found"
+    "error": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog.rss -> HTTP Error 429: Too Many Requests"
   },
   "monster-girl-tavern": {
     "title": "Monster Girl Tavern 1.1",
@@ -33,63 +33,5 @@
     "date": "Tue, 10 Nov 2026 16:20:29 GMT",
     "guid": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog/1767931/monster-girl-tavern-11",
     "feed": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog.rss"
-  },
-  "_debug": {
-    "reclaiming-the-lost": [
-      "lui421/mina-mangkukulam",
-      "brooklynannarkie/reclaiming-the-magic",
-      "zeinging/reclaim-the-landfill",
-      "zeningongberkeleyedu/reclaiming-past",
-      "darksilvergames/roarreclaiming-the-house",
-      "okydev9/elemental-conquest-reclaiming-the-core",
-      "pascal-x/the-orphan-reclaiming-the-property",
-      "monster-meow-studios/the-king-of-hell-reclaiming-the-throne",
-      "deanabii/six-seven",
-      "mtrider/voidscar",
-      "headless-press/domes-of-the-deluged-chasm",
-      "radiantbunny/lil-bun-and-the-coll",
-      "geostorm55555/rea-the-c",
-      "jumpgategames/tvstmawgtsib",
-      "randomdooodle/fruits-of-labor"
-    ],
-    "taffy-tales-redux": [
-      "ploopploop/taffus-tale-a-tricky-trip",
-      "inkspiritgames/taffy",
-      "25bluefall/taffy3d",
-      "4splaatxd44/taffy-in-music-maker-vampire-version",
-      "fuellemarco/taffy-demo",
-      "black-lotus-society/taffida-snap",
-      "brbregg/taffy",
-      "sblumhardt/hooked-on-taffy",
-      "bkbdude/pb-taffy-kingdom",
-      "25bluefall/taffy-compuser-music-made-with-nodes",
-      "taffy-ff0044/suiiika",
-      "taffy-ff0044/ultracoal",
-      "taffy-ff0044/system-failure",
-      "taffy-ff0044/volcano-jumpers",
-      "taffy/mouse-chaser-ai"
-    ]
-  },
-  "_probe": {
-    "https://passions-portal.itch.io/": {
-      "error": "HTTP Error 404: Not Found"
-    },
-    "https://passionsportal.itch.io/": {
-      "error": "HTTP Error 404: Not Found"
-    },
-    "https://uberpie.itch.io/": {
-      "title": "UberPie - itch.io",
-      "games": [
-        "static/bundle",
-        "static/lib",
-        "static/react",
-        "static/translations",
-        "static/user",
-        "uberpie/taffy-tales-redux-season-1",
-        "uberpie/taffy-tales-redux-season-1-demo",
-        "uberpie/taffy-tales-redux-season-2",
-        "uberpie/taffy-tales-redux-season-2-demo"
-      ]
-    }
   }
 }
