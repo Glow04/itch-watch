@@ -93,6 +93,16 @@ def main():
                 debug[key] = search_slugs(SEARCH_FOR[key])
     if debug:
         out["_debug"] = debug
+    out["_probe"] = {}
+    for u in ("https://passions-portal.itch.io/", "https://passionsportal.itch.io/", "https://uberpie.itch.io/"):
+        try:
+            html = get(u).decode("utf-8", "replace")
+            t = re.search(r"<title>(.*?)</title>", html, re.S)
+            links = sorted(set(re.findall(r"https://([a-z0-9-]+)\.itch\.io/([a-z0-9][a-z0-9-]+)", html)))
+            out["_probe"][u] = {"title": (t.group(1).strip()[:60] if t else ""),
+                                "games": ["%s/%s" % (a, b) for a, b in links][:12]}
+        except Exception as e:
+            out["_probe"][u] = {"error": str(e)}
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     return 1 if failed == len(GAMES) else 0
