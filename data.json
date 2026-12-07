@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-07T16:52:49Z",
+  "desert-stalker": {
+    "error": "https://zetan.itch.io/desert-stalker/devlog.rss -> HTTP Error 404: Not Found"
+  },
+  "eternum": {
+    "title": "ETERNUM [0.9] - PUBLIC RELEASE",
+    "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
+    "date": "Wed, 21 Jan 2026 16:01:11 GMT",
+    "guid": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
+    "feed": "https://caribdis.itch.io/eternum/devlog.rss"
+  },
+  "a-house-in-the-rift": {
+    "title": "New Free version on Itch! And 0.8.17 in Beta on Patreon",
+    "link": "https://zanithone.itch.io/a-house-in-the-rift/devlog/1800681/new-free-version-on-itch-and-0817-in-beta-on-patreon",
+    "date": "Mon, 23 Nov 2026 16:36:01 GMT",
+    "guid": "https://zanithone.itch.io/a-house-in-the-rift/devlog/1800681/new-free-version-on-itch-and-0817-in-beta-on-patreon",
+    "feed": "https://zanithone.itch.io/a-house-in-the-rift/devlog.rss"
+  }
+}
