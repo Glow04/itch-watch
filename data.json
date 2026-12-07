@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T17:01:32Z",
+  "fetched_at": "2026-12-07T17:02:15Z",
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
     "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
@@ -53,7 +53,43 @@
       "randomdooodle/fruits-of-labor"
     ],
     "taffy-tales-redux": [
-      "search failed: HTTP Error 429: Too Many Requests"
+      "ploopploop/taffus-tale-a-tricky-trip",
+      "inkspiritgames/taffy",
+      "25bluefall/taffy3d",
+      "4splaatxd44/taffy-in-music-maker-vampire-version",
+      "fuellemarco/taffy-demo",
+      "black-lotus-society/taffida-snap",
+      "brbregg/taffy",
+      "sblumhardt/hooked-on-taffy",
+      "bkbdude/pb-taffy-kingdom",
+      "25bluefall/taffy-compuser-music-made-with-nodes",
+      "taffy-ff0044/suiiika",
+      "taffy-ff0044/ultracoal",
+      "taffy-ff0044/system-failure",
+      "taffy-ff0044/volcano-jumpers",
+      "taffy/mouse-chaser-ai"
     ]
+  },
+  "_probe": {
+    "https://passions-portal.itch.io/": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://passionsportal.itch.io/": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://uberpie.itch.io/": {
+      "title": "UberPie - itch.io",
+      "games": [
+        "static/bundle",
+        "static/lib",
+        "static/react",
+        "static/translations",
+        "static/user",
+        "uberpie/taffy-tales-redux-season-1",
+        "uberpie/taffy-tales-redux-season-1-demo",
+        "uberpie/taffy-tales-redux-season-2",
+        "uberpie/taffy-tales-redux-season-2-demo"
+      ]
+    }
   }
 }
