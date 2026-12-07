@@ -1,8 +1,5 @@
 {
-  "fetched_at": "2026-12-07T16:54:21Z",
-  "desert-stalker": {
-    "error": "https://zetands.itch.io/desert-stalker-016/devlog.rss -> HTTP Error 404: Not Found"
-  },
+  "fetched_at": "2026-12-07T16:55:08Z",
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
     "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
@@ -16,19 +13,5 @@
     "date": "Mon, 23 Nov 2026 16:36:01 GMT",
     "guid": "https://zanithone.itch.io/a-house-in-the-rift/devlog/1800681/new-free-version-on-itch-and-0817-in-beta-on-patreon",
     "feed": "https://zanithone.itch.io/a-house-in-the-rift/devlog.rss"
-  },
-  "_debug": {
-    "https://itch.io/search?q=desert+stalker": {
-      "status": "ok",
-      "hits": [
-        "/games/tag-desert"
-      ],
-      "n_links": 6
-    },
-    "https://itch.io/search?q=desertstalker": {
-      "status": "ok",
-      "hits": [],
-      "n_links": 5
-    }
   }
 }
