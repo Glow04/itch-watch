@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T17:03:12Z",
+  "fetched_at": "2026-12-07T17:03:57Z",
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
     "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
@@ -22,10 +22,18 @@
     "feed": "https://oppaiman.itch.io/freshwomen/devlog.rss"
   },
   "reclaiming-the-lost": {
-    "error": "https://passion-portal.itch.io/reclaiming-the-lost-game/devlog.rss -> HTTP Error 429: Too Many Requests"
+    "title": "Reclaiming the Lost — Update Is Out!",
+    "link": "https://passion-portal.itch.io/reclaiming-the-lost-game/devlog/1126010/reclaiming-the-lost-update-is-out",
+    "date": "Thu, 27 Nov 2025 07:28:10 GMT",
+    "guid": "https://passion-portal.itch.io/reclaiming-the-lost-game/devlog/1126010/reclaiming-the-lost-update-is-out",
+    "feed": "https://passion-portal.itch.io/reclaiming-the-lost-game/devlog.rss"
   },
   "taffy-tales-redux": {
-    "error": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog.rss -> HTTP Error 429: Too Many Requests"
+    "title": "Season 3. They didn't all fit.",
+    "link": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog/1816439/season-3-they-didnt-all-fit",
+    "date": "Sun, 29 Nov 2026 09:56:55 GMT",
+    "guid": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog/1816439/season-3-they-didnt-all-fit",
+    "feed": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog.rss"
   },
   "monster-girl-tavern": {
     "title": "Monster Girl Tavern 1.1",
