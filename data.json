@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T15:48:41Z",
+  "fetched_at": "2026-12-15T20:25:23Z",
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
     "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
@@ -29,9 +29,17 @@
     "feed": "https://passion-portal.itch.io/reclaiming-the-lost-game/devlog.rss"
   },
   "taffy-tales-redux": {
-    "error": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog.rss -> HTTP Error 429: Too Many Requests"
+    "title": "Season 3. They didn't all fit.",
+    "link": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog/1816439/season-3-they-didnt-all-fit",
+    "date": "Sun, 29 Nov 2026 09:56:55 GMT",
+    "guid": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog/1816439/season-3-they-didnt-all-fit",
+    "feed": "https://uberpie.itch.io/taffy-tales-redux-season-2/devlog.rss"
   },
   "monster-girl-tavern": {
-    "error": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog.rss -> HTTP Error 429: Too Many Requests"
+    "title": "Monster Girl Tavern 1.1",
+    "link": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog/1767931/monster-girl-tavern-11",
+    "date": "Tue, 10 Nov 2026 16:20:29 GMT",
+    "guid": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog/1767931/monster-girl-tavern-11",
+    "feed": "https://twistedscarlett60.itch.io/monster-girl-tavern/devlog.rss"
   }
 }
