@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T12:31:47Z",
+  "fetched_at": "2026-12-17T07:22:50Z",
   "eternum": {
     "title": "ETERNUM [0.9] - PUBLIC RELEASE",
     "link": "https://caribdis.itch.io/eternum/devlog/1323605/eternum-09-public-release",
@@ -8,11 +8,7 @@
     "feed": "https://caribdis.itch.io/eternum/devlog.rss"
   },
   "a-house-in-the-rift": {
-    "title": "0.8.16 on AHITR Premium Itch! And 0.8.17 in Beta on Patreon",
-    "link": "https://zanithone.itch.io/a-house-in-the-rift/devlog/1848655/0816-on-ahitr-premium-itch-and-0817-in-beta-on-patreon",
-    "date": "Thu, 10 Dec 2026 15:10:06 GMT",
-    "guid": "https://zanithone.itch.io/a-house-in-the-rift/devlog/1848655/0816-on-ahitr-premium-itch-and-0817-in-beta-on-patreon",
-    "feed": "https://zanithone.itch.io/a-house-in-the-rift/devlog.rss"
+    "error": "https://zanithone.itch.io/a-house-in-the-rift/devlog.rss -> HTTP Error 429: Too Many Requests"
   },
   "freshwomen-s3": {
     "title": "FreshWomen S3 (36%) - Available now!",
